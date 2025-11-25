@@ -1,0 +1,4 @@
+Subject ID,Path Mask,Path Image,Phase
+0,/data/LiTS/derivatives/prepare_dir/seg/segmentation-0.nii.gz,/data/LiTS/derivatives/prepare_dir/ct/volume-0.nii.gz,Test
+1,/data/LiTS/derivatives/prepare_dir/seg/segmentation-1.nii.gz,/data/LiTS/derivatives/prepare_dir/ct/volume-1.nii.gz,Train
+2,/data/LiTS/derivatives/prepare_dir/seg/segmentation-2nii.gz,/data/LiTS/derivatives/prepare_dir/ct/volume-2.nii.gz,Val
